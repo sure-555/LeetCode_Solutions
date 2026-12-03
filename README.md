@@ -61,6 +61,7 @@ All solutions in this repository are written by me and automatically synced stra
 ## Array
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/sure-555/LeetCode_Solutions/tree/master/0238-product-of-array-except-self) |
 | [0605-can-place-flowers](https://github.com/sure-555/LeetCode_Solutions/tree/master/0605-can-place-flowers) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/sure-555/LeetCode_Solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Greedy
@@ -75,4 +76,8 @@ All solutions in this repository are written by me and automatically synced stra
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sure-555/LeetCode_Solutions/tree/master/0020-valid-parentheses) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/sure-555/LeetCode_Solutions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
